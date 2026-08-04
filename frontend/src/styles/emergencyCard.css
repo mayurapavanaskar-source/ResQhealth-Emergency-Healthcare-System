@@ -1,0 +1,36 @@
+.ecard {
+  padding: 18px;
+}
+
+.ecard-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.ecard-type {
+  font-weight: 700;
+  font-family: var(--font-heading);
+  color: var(--color-primary-dark);
+  font-size: 0.95rem;
+}
+
+.ecard-patient {
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.ecard-body p {
+  margin: 0 0 4px 0;
+}
+
+.ecard-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border);
+}
