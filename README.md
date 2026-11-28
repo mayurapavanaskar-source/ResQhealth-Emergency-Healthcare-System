@@ -7,7 +7,7 @@ The system uses **real-time communication and location-based matching** to coord
 ## Live Deployment
 
 - **Frontend:** [https://emergency-healthcare-frontend.onrender.com](https://emergency-healthcare-frontend.onrender.com)
-- **Backend health:** [https://emergency-healthcare-backend.onrender.com/api/health](https://emergency-healthcare-backend.onrender.com/api/health)
+
 
 ---
 
